@@ -16,7 +16,7 @@
     finder = {
       AppleShowAllExtensions = true;
       FXEnableExtensionChangeWarning = false;
-      _FXShowPosixPathInTitle = true;
+      _FXShowPosixPathInTitle = false;
     };
 
     # Global
