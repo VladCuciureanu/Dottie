@@ -71,8 +71,8 @@
         add_to_path "$HOME/.node/bin"
       '')
       ''
-        # Source secrets if present
-        [[ -f ~/.zsh/secrets.zsh ]] && source ~/.zsh/secrets.zsh
+        # Homebrew — adds brew CLI to PATH
+        eval "$(/opt/homebrew/bin/brew shellenv)"
 
         # FNM setup
         eval "$(fnm env --use-on-cd)"
