@@ -49,7 +49,7 @@ flake.nix              <- entry point, defines two hosts
 
 ## Things to Know
 
-- **Homebrew cleanup is aggressive** — `onActivation.cleanup = "zap"` removes anything not declared. If you `brew install` something manually, it'll be wiped on next rebuild. Declare it or lose it.
+- **Homebrew cleanup is aggressive** — `--force-cleanup --zap` removes anything not declared. If you `brew install` something manually, it'll be wiped on next rebuild. Declare it or lose it.
 - **Shell config deprecation warnings** — `programs.zsh.initExtra`/`initExtraFirst` are deprecated in favor of `programs.zsh.initContent`. Worth migrating when you get a chance.
 - **Git config is minimal** — `home/git.nix` just enables git. Your name, email, signing, aliases etc. could be declared there.
 - **Linux host "Frank"** is a skeleton — ready to flesh out when needed.

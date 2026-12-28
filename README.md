@@ -85,7 +85,7 @@ To update Nix inputs, run `nix flake update` (or `nix flake update <input>`) and
 
 Things to know:
 
-- macOS: Homebrew runs with `cleanup = "zap"`, so any cask or formula not listed in `hosts/darwin/common/default.nix` or the host file is uninstalled on every switch.
+- macOS: Homebrew runs with `--force-cleanup --zap`, so any cask or formula not listed in `hosts/darwin/common/default.nix` or the host file is uninstalled on every switch.
 - macOS: Home Manager moves files it would overwrite to `<name>.backup` instead of failing. The Linux config has no such setting, so remove conflicting files first.
 - Windows: the setup never uninstalls or upgrades apps, and copies any file it changes to `~\.dotfiles-backup` first. Private keys are not part of it: load them into the `ssh-agent` service yourself, and put the public keys and `allowed_signers` in `~\.ssh`.
 - Windows: the prompt icons need a Nerd Font, set in Windows Terminal. The setup does not install one.
