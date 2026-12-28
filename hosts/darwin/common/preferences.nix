@@ -16,12 +16,11 @@
     finder = {
       AppleShowAllExtensions = true;
       FXEnableExtensionChangeWarning = false;
-      _FXShowPosixPathInTitle = true;
+      _FXShowPosixPathInTitle = false;
     };
 
     # Global
     NSGlobalDomain = {
-      AppleShowAllExtensions = true;
       InitialKeyRepeat = 15;
       KeyRepeat = 2;
       NSAutomaticCapitalizationEnabled = false;

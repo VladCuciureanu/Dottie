@@ -8,7 +8,17 @@
   networking.hostName = "Razumikhin";
   system.primaryUser = "vlad.cuciureanu";
 
-  homebrew.casks = [
-    "discord"
-  ];
+	homebrew = {
+		taps = [
+			"vjeantet/tap"
+		];
+
+		casks = [
+			"discord"
+		];
+
+		brews = [
+			"alerter"
+		];
+	};
 }
