@@ -26,7 +26,6 @@
     casks = [
       "1password"
       "adobe-acrobat-reader"
-      "arc"
       "claude"
       "dbeaver-community"
       "ngrok"

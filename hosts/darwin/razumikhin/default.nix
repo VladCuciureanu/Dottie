@@ -11,11 +11,18 @@
 
 	homebrew = {
 		casks = [
+			"affinity"
+			"chatgpt"
 			"discord"
-			"slack"
+			"google-chrome"
+			"google-drive"
+			"obsidian"
+			"prismlauncher"
+			"rex-app"
+			"rustdesk"
 			"steam"
 			"steamcmd"
-			"unity-hub"
+			"stremio"
 			"warp"
 		];
 
