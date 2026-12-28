@@ -1,0 +1,3 @@
+# Used only in repos with a GitLab remote.
+[user]
+	signingkey = ~/.ssh/id_ed25519_gitlab.pub

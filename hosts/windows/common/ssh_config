@@ -1,0 +1,9 @@
+Host gitlab.com
+  User git
+  IdentityFile ~/.ssh/id_ed25519_gitlab.pub
+  IdentitiesOnly yes
+
+Host github.com
+  User git
+  IdentityFile ~/.ssh/id_ed25519_github.pub
+  IdentitiesOnly yes

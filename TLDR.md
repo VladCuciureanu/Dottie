@@ -8,16 +8,20 @@ flake.nix              <- entry point, defines two hosts
 │   ├── darwin/
 │   │   ├── common/    <- shared macOS: Homebrew casks, fonts, Touch ID sudo, system prefs
 │   │   └── razumikhin/<- this machine (host-specific overrides go here)
-│   └── linux/
-│       ├── common/    <- shared Linux (mostly empty)
-│       └── frank/     <- a Linux host (minimal)
+│   ├── linux/
+│   │   ├── common/    <- shared Linux (mostly empty)
+│   │   └── frank/     <- a Linux host (minimal)
+│   └── windows/
+│       ├── setup.ps1  <- installs apps and links settings (preview unless -Apply)
+│       ├── common/    <- PowerShell profile, Git and SSH settings
+│       └── frank/     <- app list and project folder
 ├── home/              <- Home Manager, shared across all platforms
 │   ├── packages.nix   <- CLI tools: eza, fd, ripgrep, bat
 │   ├── shell.nix      <- zsh config: aliases, plugins, fzf, zoxide, pyenv
 │   ├── starship.nix   <- shell prompt
 │   ├── git.nix        <- git (minimal currently)
 │   └── neovim.nix     <- NvChad, symlinked from config/nvim
-└── config/nvim/       <- NvChad neovim config
+└── config/            <- NvChad neovim config, starship.toml
 ```
 
 ## Key Concepts
@@ -37,6 +41,9 @@ flake.nix              <- entry point, defines two hosts
 | Add a CLI tool | Add to `home/packages.nix` |
 | Add a GUI app (macOS) | Add cask to `hosts/darwin/common/default.nix` |
 | Add a zsh alias/plugin | Edit `home/shell.nix` |
+| Add a Windows app | Add its winget ID to `hosts/windows/frank/packages.psd1` |
+| Add a PowerShell alias | Edit `hosts/windows/common/profile.ps1` |
+| Apply on Windows | `.\hosts\windows\setup.ps1`, then again with `-Apply` |
 | Change macOS defaults | Edit `hosts/darwin/common/preferences.nix` |
 | Add a new macOS host | New folder in `hosts/darwin/`, add to flake outputs |
 
