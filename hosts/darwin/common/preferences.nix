@@ -21,7 +21,6 @@
 
     # Global
     NSGlobalDomain = {
-      AppleShowAllExtensions = true;
       InitialKeyRepeat = 15;
       KeyRepeat = 2;
       NSAutomaticCapitalizationEnabled = false;

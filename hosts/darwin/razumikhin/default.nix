@@ -15,6 +15,9 @@
 
 		casks = [
 			"discord"
+		];
+
+		brews = [
 			"alerter"
 		];
 	};

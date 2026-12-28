@@ -4,6 +4,7 @@
     ./shell.nix
     ./neovim.nix
     ./git.nix
+    ./starship.nix
   ];
 
   home.stateVersion = "24.11";
