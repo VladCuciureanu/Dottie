@@ -19,7 +19,7 @@ in {
 
   home-manager.users.${config.system.primaryUser} = {
     xdg.configFile."git/allowed_signers".text = lib.concatMapStrings
-      (key: "vlad@cuciureanu.net namespaces=\"git\" ${key}\n") signers;
+      (key: "vlad@cuciureanu.net,vlad.cuciureanu@* namespaces=\"git\" ${key}\n") signers;
 
     programs.git = {
       signing = {
