@@ -10,10 +10,6 @@
   system.primaryUser = "vlad.cuciureanu";
 
 	homebrew = {
-		taps = [
-			"vjeantet/tap"
-		];
-
 		casks = [
 			"discord"
 			"slack"
@@ -24,7 +20,6 @@
 		];
 
 		brews = [
-			"alerter"
 			"exiftool"
 			"ffmpeg"
 			"ghostscript"
