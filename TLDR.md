@@ -49,7 +49,7 @@ flake.nix              <- entry point, defines two hosts
 
 ## Things to Know
 
-- **Homebrew cleanup is aggressive** — `--force-cleanup --zap` removes anything not declared. If you `brew install` something manually, it'll be wiped on next rebuild. Declare it or lose it.
+- **Homebrew cleanup is aggressive** — `onActivation.cleanup = "zap"` removes anything not declared. If you `brew install` something manually, it'll be wiped on next rebuild. Declare it or lose it.
 - **Git signing** — name, email and aliases are in `home/git.nix`; the Mac signs commits through 1Password, set up in `hosts/darwin/razumikhin/git.nix`.
 - **Linux host "Frank"** is a skeleton — ready to flesh out when needed.
 - **NvChad** config lives in `config/nvim/` and is symlinked in, not managed by Nix.

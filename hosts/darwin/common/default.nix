@@ -17,10 +17,7 @@
     enable = true;
     onActivation = {
       autoUpdate = true;
-      # Same as cleanup = "zap", which this nix-darwin still passes to Homebrew as
-      # --cleanup, an option Homebrew 7 removed. Newer nix-darwin has this fixed.
-      cleanup = "none";
-      extraFlags = [ "--force-cleanup" "--zap" ];
+      cleanup = "zap";
       upgrade = true;
     };
     casks = [
