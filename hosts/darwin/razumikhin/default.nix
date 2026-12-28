@@ -3,6 +3,7 @@
 { ... }: {
   imports = [
     ../common
+    ./git.nix
   ];
 
   networking.hostName = "Razumikhin";
@@ -15,10 +16,20 @@
 
 		casks = [
 			"discord"
+			"slack"
+			"steam"
+			"steamcmd"
+			"unity-hub"
+			"warp"
 		];
 
 		brews = [
 			"alerter"
+			"exiftool"
+			"ffmpeg"
+			"ghostscript"
+			"smartmontools"
+			"wget"
 		];
 	};
 }
