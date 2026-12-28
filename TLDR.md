@@ -12,8 +12,9 @@ flake.nix              <- entry point, defines two hosts
 │       ├── common/    <- shared Linux (mostly empty)
 │       └── frank/     <- a Linux host (minimal)
 ├── home/              <- Home Manager, shared across all platforms
-│   ├── packages.nix   <- CLI tools: eza, fd, ripgrep, bat, pyenv
-│   ├── shell.nix      <- zsh config: aliases, plugins, starship prompt, fzf, zoxide
+│   ├── packages.nix   <- CLI tools: eza, fd, ripgrep, bat
+│   ├── shell.nix      <- zsh config: aliases, plugins, fzf, zoxide, pyenv
+│   ├── starship.nix   <- shell prompt
 │   ├── git.nix        <- git (minimal currently)
 │   └── neovim.nix     <- NvChad, symlinked from config/nvim
 └── config/nvim/       <- NvChad neovim config
